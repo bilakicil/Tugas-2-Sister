@@ -17,14 +17,10 @@ Simulasi menampilkan:
 Jalankan perintah berikut di terminal:
 
 ```bash
-git clone <URL_REPOSITORY_KAMU>
-cd "Tugas 2"
+git clone <https://github.com/bilakicil/Tugas-2-Sister>
+cd "Tugas-2-Sister"
 ```
 
-Catatan:
-
-- Ganti `<URL_REPOSITORY_KAMU>` dengan URL GitHub/GitLab repo kamu.
-- Jika nama folder hasil clone berbeda, sesuaikan perintah `cd`.
 
 ## 2. Cek Python
 
@@ -86,7 +82,3 @@ Yang terlihat di aplikasi:
 4. Lihat update metrik throughput dan total pesan pada tabel.
 5. Klik `Hentikan Simulasi` untuk berhenti.
 
----
-
-Selamat mencoba simulasi.
-Jika kamu mau, saya juga bisa bantu tambahkan screenshot tampilan aplikasi ke README ini.
